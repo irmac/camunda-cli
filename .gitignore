@@ -57,3 +57,6 @@ Thumbs.db
 
 # Local configuration (user configs should not be committed)
 config.json
+
+
+packages/
