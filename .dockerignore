@@ -1,0 +1,15 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+.env
+.nyc_output
+coverage
+.eslintrc.js
+.prettierrc
+jest.config.js
+*.test.ts
+*.spec.ts
+.devcontainer
+packages
+DEBUG-INCIDENT-MESSAGES.md
